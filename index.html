@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Arman | Futuristic 3D Portfolio</title>
+    <meta name="description" content="Portfolio of Muhammad Arman, a passionate Digital Marketer and Web Coder specializing in helping brands grow through creative marketing strategies, powerful online campaigns, and custom website development." />
+    <meta name="keywords" content="Muhammad Arman, Digital Marketer, Web Developer, Web Coder, WordPress Developer, Meta Ads, Google Ads, SEO, Next.js, Tailwind CSS, Three.js, Framer Motion, 3D Portfolio, Vercel" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Muhammad Arman | Digital Marketer & Web Developer" />
+    <meta property="og:description" content="Helping brands grow through creative marketing and web innovation." />
+    <meta property="og:image" content="https://picsum.photos/seed/og-image/1200/630" />
+    <meta property="og:url" content="#" />
+    <meta property="og:type" content="website" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#00f6ff',
+              'secondary': '#ff00ea',
+              'dark-bg': '#0a0a1a',
+              'dark-card': '#121224',
+              'light-bg': '#f0f4f8',
+              'light-card': '#ffffff',
+            },
+            animation: {
+              'spin-slow': 'spin 15s linear infinite',
+              'fade-in-up': 'fade-in-up 0.8s ease-out forwards',
+              'blink-caret': 'blink-caret 1s step-end infinite',
+            },
+            keyframes: {
+              'fade-in-up': {
+                '0%': {
+                  opacity: '0',
+                  transform: 'translateY(20px)'
+                },
+                '100%': {
+                  opacity: '1',
+                  transform: 'translateY(0)'
+                },
+              },
+              'blink-caret': {
+                'from, to': { borderColor: 'transparent' },
+                '50%': { borderColor: 'currentColor' },
+              }
+            },
+            boxShadow: {
+              'glow-primary': '0 0 15px rgba(0, 246, 255, 0.5), 0 0 5px rgba(0, 246, 255, 0.8)',
+              'glow-secondary': '0 0 15px rgba(255, 0, 234, 0.5), 0 0 5px rgba(255, 0, 234, 0.8)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        scroll-behavior: smooth;
+      }
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      body.dark {
+        background-color: #0a0a1a;
+        background-image: radial-gradient(circle at 1px 1px, rgba(0, 246, 255, 0.15) 1px, transparent 0);
+        background-size: 2.5rem 2.5rem;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "vite": "https://aistudiocdn.com/vite@^7.1.12",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
